@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>📂 Script Runner (Numbered List + Sequences)</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- FontAwesome for icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <!-- Sortable.js for drag-and-drop -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.0/Sortable.min.js"></script>
+
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background-color: var(--bs-body-bg);
+      color: var(--bs-body-color);
+    }
+
+    /* Numbered single-column list */
+    .scripts-list {
+      counter-reset: item;
+      list-style: none;
+      flex-grow: 1;
+      overflow-y: auto;
+      padding-left: 0;
+      margin-bottom: 1rem;
+    }
+    .scripts-list .script-item,
+    .scripts-list .sequence-step {
+      counter-increment: item;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background-color: var(--bs-card-bg);
+      border: none;
+      border-radius: 0.5rem;
+      padding: 0.5rem 1rem;
+      margin-bottom: 0.5rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+      transition: transform .2s, box-shadow .2s;
+      list-style: none;
+    }
+    .scripts-list .script-item:hover,
+    .scripts-list .sequence-step:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+    .scripts-list .script-item::before,
+    .scripts-list .sequence-step::before {
+      content: counter(item) ".";
+      font-weight: 600;
+      margin-right: 0.75rem;
+    }
+
+    .script-name, .step-handle {
+      flex-grow: 1;
+      display: flex;
+      align-items: center;
+      cursor: grab;
+      user-select: none;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .script-actions .btn,
+    .step-actions .btn {
+      flex: 1;
+      margin-left: 0.5rem;
+      padding: 0.25rem 0.5rem;
+      font-size: 0.8rem;
+      border-radius: 0.25rem;
+      border: none;
+      transition: background-color .2s;
+    }
+    .btn-run {
+      background-color: var(--bs-success);
+      color: #fff;
+    }
+    .btn-run:hover {
+      background-color: #218838;
+    }
+
+    /* Check icon next to run button */
+    .check-icon {
+      font-size: 1rem;
+      line-height: 1;
+    }
+
+    /* Shrink Load/Save buttons */
+    #basedir {
+      flex: 1;
+    }
+    .btn-load, .btn-save {
+      border-radius: 0.25rem;
+      padding: 0.25rem 0.5rem;
+      font-size: 0.85rem;
+      color: #fff;
+      border: none;
+      transition: background-color .2s;
+    }
+    .btn-load, .btn-save {
+      background-color: var(--bs-primary);
+    }
+    .btn-load:hover, .btn-save:hover {
+      background-color: #0056b3;
+    }
+
+    #filter {
+      width: 100%;
+      margin-bottom: 1rem;
+    }
+
+    .breadcrumb-item.active {
+      font-weight: 600;
+    }
+
+    #debug {
+      font-family: monospace;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-light px-3">
+    <a class="navbar-brand fw-bold" href="#">📂 Script Runner</a>
+    <div class="ms-auto form-check form-switch">
+      <input class="form-check-input" type="checkbox" id="themeToggle">
+      <label class="form-check-label" for="themeToggle">
+        <i class="fa-regular fa-moon"></i>
+      </label>
+    </div>
+  </nav>
+
+  <div class="container my-4 flex-grow-1 d-flex flex-column">
+
+    <!-- Folder load + save -->
+    <div class="row g-2 mb-3">
+      <div class="col-md-8 d-flex">
+        <input id="basedir" type="text" class="form-control" placeholder="Folder path (leave blank for default)">
+        <button id="loadBtn" class="btn btn-load ms-2">
+          <i class="fa fa-refresh"></i> Load
+        </button>
+      </div>
+      <div class="col-md-4 d-flex justify-content-end">
+        <div class="btn-group me-2" role="group" id="extFilter">
+          <button type="button" class="btn btn-outline-secondary active" data-ext="all">All</button>
+          <button type="button" class="btn btn-outline-secondary" data-ext=".py">.py</button>
+          <button type="button" class="btn btn-outline-secondary" data-ext=".exe">.exe</button>
+        </div>
+        <button id="saveOrderBtn" class="btn btn-save">
+          <i class="fa fa-save"></i> Save Order
+        </button>
+      </div>
+    </div>
+
+    <!-- Breadcrumb -->
+    <nav aria-label="breadcrumb">
+      <ol id="breadcrumb" class="breadcrumb"></ol>
+    </nav>
+
+    <!-- Text search -->
+    <input id="filter" type="text" class="form-control" placeholder="Filter scripts…">
+
+    <!-- Numbered script list -->
+    <ol id="scripts" class="scripts-list"></ol>
+
+    <!-- Debug Output (moved up) -->
+    <div class="mt-4">
+      <h5 class="d-flex align-items-center mb-2">
+        Debug Output
+        <button id="clearBtn" class="btn btn-sm btn-outline-secondary ms-3">Clear</button>
+      </h5>
+      <div id="debug" class="border bg-light p-3" style="height:200px; overflow:auto;"></div>
+    </div>
+
+    <!-- Custom Sequence Section -->
+    <div class="mt-4">
+      <h5>Custom Sequence</h5>
+      <div class="row g-2 mb-2">
+        <div class="col-auto">
+          <select id="customSequenceSelect" class="form-select">
+            <option value="">-- Select Custom Sequence --</option>
+          </select>
+        </div>
+        <div class="col-auto">
+          <button id="newCustomSeqBtn" class="btn btn-outline-primary">New Custom Sequence</button>
+          <button id="deleteCustomSeqBtn" class="btn btn-outline-danger">Delete Custom Sequence</button>
+          <button id="saveCustomSeqBtn" class="btn btn-outline-success">Save Custom Sequence</button>
+        </div>
+      </div>
+      <ol id="customSequenceItems" class="scripts-list"></ol>
+      <button id="addCustomStepBtn" class="btn btn-outline-secondary">Add Item</button>
+    </div>
+
+    <!-- Sequence Manager: Selection -->
+    <div class="mt-4">
+      <h5>Sequence Manager</h5>
+      <div class="row g-2 mb-2">
+        <div class="col-auto">
+          <select id="sequenceSelect" class="form-select">
+            <option value="">-- Select Sequence --</option>
+          </select>
+        </div>
+        <div class="col-auto">
+          <button id="newSeqBtn" class="btn btn-outline-primary">New Sequence</button>
+          <button id="deleteSeqBtn" class="btn btn-outline-danger">Delete Sequence</button>
+          <button id="saveSeqBtn" class="btn btn-outline-success">Save Sequence</button>
+          <button id="runSeqBtn" class="btn btn-run ms-2">
+            <i class="fa fa-play me-1"></i>Run Sequence
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sequence Manager: Steps (with timers) -->
+    <div class="mb-4">
+      <ol id="sequenceSteps" class="scripts-list"></ol>
+      <button id="addStepBtn" class="btn btn-outline-secondary">Add Step</button>
+    </div>
+
+    <!-- Toast container -->
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index:1055">
+      <div id="toastContainer"></div>
+    </div>
+
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    let currentEventSource = null;
+    let currentBaseDir = '';
+    let sequences = {};
+    let customSequences = {};
+
+    const scriptsEl = document.getElementById('scripts');
+    const debugEl = document.getElementById('debug');
+    const toastContainer = document.getElementById('toastContainer');
+
+    // Theme toggle
+    document.getElementById('themeToggle').addEventListener('change', e => {
+      document.documentElement.setAttribute('data-bs-theme', e.target.checked ? 'dark' : 'light');
+    });
+
+    // Extension filter
+    document.getElementById('extFilter').addEventListener('click', e => {
+      if (!e.target.matches('button')) return;
+      Array.from(e.currentTarget.children).forEach(btn =>
+        btn.classList.toggle('active', btn === e.target)
+      );
+      const ext = e.target.dataset.ext;
+      Array.from(scriptsEl.children).forEach(item => {
+        item.style.display =
+          ext === 'all' || item.dataset.name.toLowerCase().endsWith(ext)
+            ? ''
+            : 'none';
+      });
+    });
+
+    // Folder load
+    document.getElementById('loadBtn').onclick = () => {
+      currentBaseDir = document.getElementById('basedir').value.trim();
+      updateBreadcrumb();
+      loadScripts();
+      loadSequences();
+      loadCustomSequences();
+    };
+
+    // Save script order
+    document.getElementById('saveOrderBtn').onclick = saveOrder;
+
+    // Text filter
+    document.getElementById('filter').addEventListener('input', e => {
+      const term = e.target.value.toLowerCase();
+      const activeExt = document.querySelector('#extFilter .active').dataset.ext;
+      Array.from(scriptsEl.children).forEach(item => {
+        const matchesText = item.dataset.name.toLowerCase().includes(term);
+        const matchesExt = activeExt === 'all' || item.dataset.name.toLowerCase().endsWith(activeExt);
+        item.style.display = matchesText && matchesExt ? '' : 'none';
+      });
+    });
+
+    // Clear button: removes all check marks and clears debug
+    document.getElementById('clearBtn').onclick = () => {
+      document.querySelectorAll('.check-icon').forEach(icon => icon.remove());
+      debugEl.textContent = '';
+    };
+
+    // Sequence-manager buttons
+    document.getElementById('newSeqBtn').onclick = newSequence;
+    document.getElementById('deleteSeqBtn').onclick = deleteSequence;
+    document.getElementById('saveSeqBtn').onclick = saveSequences;
+    document.getElementById('runSeqBtn').onclick = runSequence;
+    document.getElementById('sequenceSelect').addEventListener('change', e => populateSequence(e.target.value));
+    document.getElementById('addStepBtn').onclick = () => createStep();
+
+    // Custom-sequence buttons
+    document.getElementById('newCustomSeqBtn').onclick = newCustomSequence;
+    document.getElementById('deleteCustomSeqBtn').onclick = deleteCustomSequence;
+    document.getElementById('saveCustomSeqBtn').onclick = saveCustomSequences;
+    document.getElementById('customSequenceSelect').addEventListener('change', e => populateCustomSequence(e.target.value));
+    document.getElementById('addCustomStepBtn').onclick = () => createCustomStep();
+
+    // Helper: update the breadcrumb
+    function updateBreadcrumb() {
+      const bc = document.getElementById('breadcrumb');
+      bc.innerHTML = '';
+      const parts = currentBaseDir
+        ? currentBaseDir.split(/[/\\]+/)
+        : ['Default Folder'];
+      parts.reduce((path, p, i) => {
+        const li = document.createElement('li');
+        li.className = 'breadcrumb-item' + (i === parts.length - 1 ? ' active' : '');
+        li.textContent = p;
+        bc.appendChild(li);
+        return path + (i > 0 ? '/' : '') + p;
+      }, '');
+    }
+
+    // ── SCRIPT LIST ────────────────────────────────────────────────────────────
+
+    function loadScripts() {
+      fetch('/scripts' + (currentBaseDir ? '?basedir=' + encodeURIComponent(currentBaseDir) : ''))
+        .then(r => r.json())
+        .then(list => {
+          scriptsEl.innerHTML = '';
+          if (list.error) return showToast('Error: ' + list.error, 'danger');
+          if (!list.length) return showToast('No scripts found.', 'warning');
+
+          list.forEach(name => {
+            const item = document.createElement('li');
+            item.className = 'script-item';
+            item.dataset.name = name;
+
+            const baseName = name.replace(/\.(py|exe)$/i, '');
+            let displayName = baseName.replace(/Call|Run/gi, '').trim() || baseName;
+
+            const handle = document.createElement('div');
+            handle.className = 'script-name';
+            handle.innerHTML = `<i class="fa fa-grip-lines me-2"></i>${displayName}`;
+
+            const actions = document.createElement('div');
+            actions.className = 'script-actions d-flex';
+            const runBtn = document.createElement('button');
+            runBtn.className = 'btn btn-run';
+            runBtn.innerHTML = '<i class="fa fa-play me-1"></i>Run';
+            runBtn.onclick = () => runScript(name);
+            actions.appendChild(runBtn);
+
+            item.appendChild(handle);
+            item.appendChild(actions);
+            scriptsEl.appendChild(item);
+          });
+
+          Sortable.create(scriptsEl, {
+            handle: '.script-name',
+            animation: 150
+          });
+        })
+        .catch(() => showToast('Network error loading scripts', 'danger'));
+    }
+
+    function saveOrder() {
+      const order = Array.from(scriptsEl.children).map(item => item.dataset.name);
+      fetch('/scripts/order', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ basedir: currentBaseDir, order })
+      })
+        .then(r => r.json())
+        .then(resp => {
+          if (resp.success) showToast('Order saved', 'success');
+          else showToast('Save error: ' + resp.error, 'danger');
+        })
+        .catch(() => showToast('Network error saving order', 'danger'));
+    }
+
+    function runScript(name) {
+      markRun(name);
+      if (currentEventSource) currentEventSource.close();
+      debugEl.textContent = '';
+      const params = new URLSearchParams();
+      params.set('script', name);
+      if (currentBaseDir) params.set('basedir', currentBaseDir);
+      currentEventSource = new EventSource('/run?' + params);
+      currentEventSource.onmessage = e => {
+        debugEl.textContent += e.data + '\n';
+        debugEl.scrollTop = debugEl.scrollHeight;
+      };
+      currentEventSource.onerror = () => {
+        currentEventSource.close();
+        showToast('Stream error', 'danger');
+      };
+    }
+
+    function markRun(name) {
+      const li = Array.from(scriptsEl.children).find(item => item.dataset.name === name);
+      if (!li) return;
+      const actionsDiv = li.querySelector('.script-actions');
+      if (!actionsDiv.querySelector('.check-icon')) {
+        const icon = document.createElement('i');
+        icon.className = 'fa fa-check text-success ms-2 check-icon';
+        actionsDiv.appendChild(icon);
+      }
+    }
+
+    // ── SEQUENCES (with timers) ────────────────────────────────────────────────
+
+    function loadSequences() {
+      fetch('/sequences' + (currentBaseDir ? '?basedir=' + encodeURIComponent(currentBaseDir) : ''))
+        .then(r => r.json())
+        .then(data => {
+          if (data.error) return showToast('Error loading sequences: ' + data.error, 'danger');
+          sequences = data;
+          const sel = document.getElementById('sequenceSelect');
+          sel.innerHTML = '<option value="">-- Select Sequence --</option>';
+          Object.keys(sequences).forEach(name => {
+            const opt = document.createElement('option');
+            opt.value = name; opt.textContent = name;
+            sel.appendChild(opt);
+          });
+          populateSequence('');
+        })
+        .catch(() => showToast('Network error loading sequences', 'danger'));
+    }
+
+    function populateSequence(name) {
+      const container = document.getElementById('sequenceSteps');
+      container.innerHTML = '';
+      if (!name || !sequences[name]) return;
+      sequences[name].forEach(step => {
+        createStep(step.script, step.delay);
+      });
+      Sortable.create(container, {
+        handle: '.step-handle',
+        animation: 150
+      });
+    }
+
+    function createStep(selectedScript = '', delaySeconds = 0) {
+      const li = document.createElement('li');
+      li.className = 'sequence-step';
+      const handle = document.createElement('div');
+      handle.className = 'step-handle';
+      handle.innerHTML = '<i class="fa fa-grip-lines me-2"></i>Step';
+      li.appendChild(handle);
+
+      const select = document.createElement('select');
+      select.className = 'form-select form-select-sm me-2';
+      select.style.flex = '2';
+      Array.from(scriptsEl.children).forEach(item => {
+        const name = item.dataset.name;
+        const opt = document.createElement('option');
+        opt.value = name;
+        opt.textContent = name.replace(/\.(py|exe)$/i, '');
+        if (name === selectedScript) opt.selected = true;
+        select.appendChild(opt);
+      });
+      li.appendChild(select);
+
+      const input = document.createElement('input');
+      input.type = 'number';
+      input.min = '0';
+      input.value = delaySeconds;
+      input.className = 'form-control form-control-sm me-2';
+      input.style.width = '80px';
+      input.title = 'Delay (sec)';
+      li.appendChild(input);
+
+      const btn = document.createElement('button');
+      btn.className = 'btn btn-outline-danger btn-sm';
+      btn.innerHTML = '<i class="fa fa-trash"></i>';
+      btn.onclick = () => li.remove();
+      li.appendChild(btn);
+
+      document.getElementById('sequenceSteps').appendChild(li);
+    }
+
+    function getSequenceFromUI() {
+      const steps = [];
+      document.querySelectorAll('#sequenceSteps .sequence-step').forEach(li => {
+        const script = li.querySelector('select').value;
+        const delay = parseInt(li.querySelector('input').value, 10) || 0;
+        steps.push({ script, delay });
+      });
+      return steps;
+    }
+
+    function newSequence() {
+      const name = prompt('Enter new sequence name:');
+      if (!name) return;
+      if (sequences[name]) return showToast('Sequence already exists', 'warning');
+      sequences[name] = [];
+      const sel = document.getElementById('sequenceSelect');
+      const opt = document.createElement('option');
+      opt.value = name; opt.textContent = name;
+      sel.appendChild(opt);
+      sel.value = name;
+      populateSequence(name);
+    }
+
+    function deleteSequence() {
+      const sel = document.getElementById('sequenceSelect');
+      const name = sel.value;
+      if (!name) return showToast('No sequence selected', 'warning');
+      if (!confirm(`Delete sequence "${name}"?`)) return;
+      delete sequences[name];
+      saveSequences();
+    }
+
+    function saveSequences() {
+      const sel = document.getElementById('sequenceSelect');
+      const name = sel.value;
+      if (!name) return showToast('Choose a sequence to save', 'warning');
+      sequences[name] = getSequenceFromUI();
+      fetch('/sequences', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ basedir: currentBaseDir, sequences })
+      })
+        .then(r => r.json())
+        .then(resp => {
+          if (resp.success) {
+            showToast('Sequences saved', 'success');
+            loadSequences();
+          } else {
+            showToast('Save error: ' + resp.error, 'danger');
+          }
+        })
+        .catch(() => showToast('Network error saving sequences', 'danger'));
+    }
+
+    function runSequence() {
+      const sel = document.getElementById('sequenceSelect');
+      const name = sel.value;
+      if (!name) return showToast('Choose a sequence to run', 'warning');
+      if (currentEventSource) currentEventSource.close();
+      debugEl.textContent = '';
+      const params = new URLSearchParams();
+      params.set('sequence', name);
+      if (currentBaseDir) params.set('basedir', currentBaseDir);
+      currentEventSource = new EventSource('/run_sequence?' + params);
+      currentEventSource.onmessage = e => {
+        debugEl.textContent += e.data + '\n';
+        debugEl.scrollTop = debugEl.scrollHeight;
+      };
+      currentEventSource.onerror = () => {
+        currentEventSource.close();
+        showToast('Stream error', 'danger');
+      };
+    }
+
+    // ── CUSTOM SEQUENCES (no timers) ───────────────────────────────────────────
+
+    function loadCustomSequences() {
+      fetch('/custom_sequences' + (currentBaseDir ? '?basedir=' + encodeURIComponent(currentBaseDir) : ''))
+        .then(r => r.json())
+        .then(data => {
+          if (data.error) return showToast('Error loading custom sequences: ' + data.error, 'danger');
+          customSequences = data;
+          const sel = document.getElementById('customSequenceSelect');
+          sel.innerHTML = '<option value="">-- Select Custom Sequence --</option>';
+          Object.keys(customSequences).forEach(name => {
+            const opt = document.createElement('option');
+            opt.value = name; opt.textContent = name;
+            sel.appendChild(opt);
+          });
+          populateCustomSequence('');
+        })
+        .catch(() => showToast('Network error loading custom sequences', 'danger'));
+    }
+
+    function populateCustomSequence(name) {
+      const container = document.getElementById('customSequenceItems');
+      container.innerHTML = '';
+      if (!name || !customSequences[name]) return;
+      customSequences[name].forEach(scriptName => {
+        createCustomStep(scriptName);
+      });
+      Sortable.create(container, {
+        handle: '.step-handle',
+        animation: 150
+      });
+    }
+
+    function createCustomStep(selectedScript = '') {
+      const li = document.createElement('li');
+      li.className = 'sequence-step';
+      const handle = document.createElement('div');
+      handle.className = 'step-handle';
+      handle.innerHTML = '<i class="fa fa-grip-lines me-2"></i>Item';
+      li.appendChild(handle);
+
+      const select = document.createElement('select');
+      select.className = 'form-select form-select-sm me-2';
+      select.style.flex = '2';
+      Array.from(scriptsEl.children).forEach(item => {
+        const name = item.dataset.name;
+        const opt = document.createElement('option');
+        opt.value = name;
+        opt.textContent = name.replace(/\.(py|exe)$/i, '');
+        if (name === selectedScript) opt.selected = true;
+        select.appendChild(opt);
+      });
+      li.appendChild(select);
+
+      const runBtn = document.createElement('button');
+      runBtn.className = 'btn btn-run btn-sm custom-run-btn';
+      runBtn.textContent = 'Run';
+      runBtn.onclick = () => runCustomScript(select.value, li);
+      li.appendChild(runBtn);
+
+      const delBtn = document.createElement('button');
+      delBtn.className = 'btn btn-outline-danger btn-sm ms-2';
+      delBtn.innerHTML = '<i class="fa fa-trash"></i>';
+      delBtn.onclick = () => li.remove();
+      li.appendChild(delBtn);
+
+      document.getElementById('customSequenceItems').appendChild(li);
+    }
+
+    function getCustomSequenceFromUI() {
+      const items = [];
+      document.querySelectorAll('#customSequenceItems .sequence-step').forEach(li => {
+        const script = li.querySelector('select').value;
+        items.push(script);
+      });
+      return items;
+    }
+
+    function newCustomSequence() {
+      const name = prompt('Enter new custom sequence name:');
+      if (!name) return;
+      if (customSequences[name]) return showToast('Custom sequence already exists', 'warning');
+      customSequences[name] = [];
+      const sel = document.getElementById('customSequenceSelect');
+      const opt = document.createElement('option');
+      opt.value = name; opt.textContent = name;
+      sel.appendChild(opt);
+      sel.value = name;
+      populateCustomSequence(name);
+    }
+
+    function deleteCustomSequence() {
+      const sel = document.getElementById('customSequenceSelect');
+      const name = sel.value;
+      if (!name) return showToast('No custom sequence selected', 'warning');
+      if (!confirm(`Delete custom sequence "${name}"?`)) return;
+      delete customSequences[name];
+      saveCustomSequences();
+    }
+
+    function saveCustomSequences() {
+      const sel = document.getElementById('customSequenceSelect');
+      const name = sel.value;
+      if (!name) return showToast('Choose a custom sequence to save', 'warning');
+      customSequences[name] = getCustomSequenceFromUI();
+      fetch('/custom_sequences', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ basedir: currentBaseDir, custom_sequences: customSequences })
+      })
+        .then(r => r.json())
+        .then(resp => {
+          if (resp.success) {
+            showToast('Custom sequences saved', 'success');
+            loadCustomSequences();
+          } else {
+            showToast('Save error: ' + resp.error, 'danger');
+          }
+        })
+        .catch(() => showToast('Network error saving custom sequences', 'danger'));
+    }
+
+    function runCustomScript(name, li) {
+      markCustomRun(li);
+      if (currentEventSource) currentEventSource.close();
+      debugEl.textContent = '';
+      const params = new URLSearchParams();
+      params.set('script', name);
+      if (currentBaseDir) params.set('basedir', currentBaseDir);
+      currentEventSource = new EventSource('/run?' + params);
+      currentEventSource.onmessage = e => {
+        debugEl.textContent += e.data + '\n';
+        debugEl.scrollTop = debugEl.scrollHeight;
+      };
+      currentEventSource.onerror = () => {
+        currentEventSource.close();
+        showToast('Stream error', 'danger');
+      };
+    }
+
+    function markCustomRun(li) {
+      if (li.querySelector('.check-icon')) return;
+      const icon = document.createElement('i');
+      icon.className = 'fa fa-check text-success ms-2 check-icon';
+      li.querySelector('.custom-run-btn').after(icon);
+    }
+
+    // Initial load
+    updateBreadcrumb();
+    loadScripts();
+    loadSequences();
+    loadCustomSequences();
+
+    // Toast helper
+    function showToast(msg, type = 'info') {
+      const t = document.createElement('div');
+      t.className = `toast align-items-center text-bg-${type} border-0 mb-2`;
+      t.role = 'alert'; t.ariaLive = 'assertive'; t.ariaAtomic = 'true';
+      t.innerHTML = `
+        <div class="d-flex">
+          <div class="toast-body">${msg}</div>
+          <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+        </div>`;
+      toastContainer.appendChild(t);
+      new bootstrap.Toast(t, { delay: 3000 }).show();
+      t.addEventListener('hidden.bs.toast', () => t.remove());
+    }
+  </script>
+</body>
+</html>

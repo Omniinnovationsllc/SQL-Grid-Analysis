@@ -1,0 +1,682 @@
+2025-05-06 23:41:54,786 ERROR: Instances directory not found: Z:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-06 23:52:53,573 ERROR: Instances directory not found: Z:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-07 08:26:19,914 ERROR: Instances directory not found: Z:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-07 08:28:51,987 ERROR: Instances directory not found: Z:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-07 08:51:37,077 ERROR: Instances directory not found: Z:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-07 20:05:27,231 ERROR: Instances directory not found: Y:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-07 20:10:45,069 ERROR: Instances directory not found: Y:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-07 20:23:23,522 ERROR: Instances directory not found: Y:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-07 20:23:36,941 ERROR: Instances directory not found: Y:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-07 20:27:48,989 ERROR: Instances directory not found: Y:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-07 21:43:59,688 ERROR: Instances directory not found: Y:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-07 22:04:24,272 ERROR: Instances directory not found: Y:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-22 21:11:59,467 ERROR: Instances directory not found: Y:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-22 21:15:01,590 ERROR: Instances directory not found: Y:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-22 22:15:47,083 ERROR: Instances directory not found: Y:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-22 22:19:27,773 ERROR: Instances directory not found: Y:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-22 22:19:49,183 ERROR: Instances directory not found: Y:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-05-22 22:20:03,019 ERROR: Instances directory not found: Y:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-07-11 12:18:58,377 ERROR: Instances directory not found: B:\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-07-11 12:19:31,009 ERROR: Instances directory not found: B:\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-07-11 12:19:42,776 ERROR: Instances directory not found: B:\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-07-11 12:23:19,807 ERROR: Instances directory not found: B:\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-07-11 12:24:23,004 ERROR: Instances directory not found: B:\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-07-11 12:28:30,782 ERROR: Instances directory not found: B:\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-07-11 12:29:44,455 ERROR: Instances directory not found: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-07-11 12:30:30,486 ERROR: Instances directory not found: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-07-11 12:31:30,375 ERROR: Instances directory not found: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-07-11 12:31:59,126 INFO: Found 9 .beopt file(s) to process under O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances
+2025-07-11 12:31:59,128 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test10\MF_99-00_CZ9_JC_0801222.BEopt ===
+2025-07-11 12:31:59,128 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test2\MF_99-00_CZ10_JC_071522.BEopt ===
+2025-07-11 12:31:59,128 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test3\MF_99-00_CZ13_AP_071222.BEopt ===
+2025-07-11 12:31:59,128 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test4\MF_99-00_CZ14_AP_071222.BEopt ===
+2025-07-11 12:31:59,129 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test5\MF_99-00_CZ15_AP_071222.BEopt ===
+2025-07-11 12:31:59,129 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test6\MF_99-00_CZ16_AP_060122.BEopt ===
+2025-07-11 12:31:59,129 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test7\MF_99-00_CZ5_JC_080122.BEopt ===
+2025-07-11 12:31:59,129 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test8\MF_99-00_CZ6_AP_060122.BEopt ===
+2025-07-11 12:31:59,129 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test9\MF_99-00-CZ8_JC_080322.BEopt ===
+2025-07-11 12:31:59,130 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_cngmfxf1
+2025-07-11 12:31:59,130 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_ipvli0gh
+2025-07-11 12:31:59,131 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_er_ed7e_
+2025-07-11 12:31:59,131 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_3iq80n07
+2025-07-11 12:31:59,131 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_qgiqfjhe
+2025-07-11 12:31:59,131 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_rbn1ep9v
+2025-07-11 12:31:59,131 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_k16vkxkh
+2025-07-11 12:31:59,131 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_zacqlz_q
+2025-07-11 12:31:59,132 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_4k6ym4_h
+2025-07-11 12:31:59,150 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 12:31:59,150 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 12:31:59,150 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 12:31:59,150 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 12:31:59,150 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,151 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 12:31:59,151 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,151 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,152 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,152 DEBUG:   BURBANK-GLENDALE_722880_CZ2010.epw
+2025-07-11 12:31:59,152 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 12:31:59,152 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,153 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 12:31:59,153 DEBUG:   5d859292-a714-4b89-a692-640c76acf860.Output.sqlite
+2025-07-11 12:31:59,153 DEBUG:   b56acba0-b328-4109-becb-1389a1c85dfb.Output.sqlite
+2025-07-11 12:31:59,154 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 12:31:59,154 DEBUG:   9efaab0e-d2a3-45e6-ac24-eabd7151e757.Output.sqlite
+2025-07-11 12:31:59,154 DEBUG:   cf9bed89-a33b-47ff-9d7e-1b8c3c1b5f0c.Output.sqlite
+2025-07-11 12:31:59,154 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,155 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 12:31:59,155 DEBUG:   b71e1379-0206-41fc-8357-ebeec0d7109a.Output.sqlite
+2025-07-11 12:31:59,155 DEBUG:   19188d0a-7bbc-4996-838f-3c0c3977c2d3.Output.sqlite
+2025-07-11 12:31:59,155 DEBUG:   5d859292-a714-4b89-a692-640c76acf860.Project.sqlite
+2025-07-11 12:31:59,156 DEBUG:   b56acba0-b328-4109-becb-1389a1c85dfb.Project.sqlite
+2025-07-11 12:31:59,156 DEBUG:   01617c64-0dc2-4252-a1fa-56aa4d102714.Output.sqlite
+2025-07-11 12:31:59,156 DEBUG:   9efaab0e-d2a3-45e6-ac24-eabd7151e757.Project.sqlite
+2025-07-11 12:31:59,157 DEBUG:   cf9bed89-a33b-47ff-9d7e-1b8c3c1b5f0c.Project.sqlite
+2025-07-11 12:31:59,157 DEBUG:   CZ16. BLUE-CANYON_725845_CZ2010.epw
+2025-07-11 12:31:59,157 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,158 DEBUG:   b71e1379-0206-41fc-8357-ebeec0d7109a.Project.sqlite
+2025-07-11 12:31:59,158 DEBUG:   19188d0a-7bbc-4996-838f-3c0c3977c2d3.Project.sqlite
+2025-07-11 12:31:59,159 DEBUG:   CZ13. FRESNO_723890_CZ2010.epw
+2025-07-11 12:31:59,159 DEBUG:   CZ10. RIVERSIDE_722869_CZ2010.epw
+2025-07-11 12:31:59,159 DEBUG:   01617c64-0dc2-4252-a1fa-56aa4d102714.Project.sqlite
+2025-07-11 12:31:59,160 DEBUG:   CZ14. PALMDALE_723820_CZ2010.epw
+2025-07-11 12:31:59,161 DEBUG:   ddcacd0d-57f8-46a8-ba19-5193cc1cb5bb.Output.sqlite
+2025-07-11 12:31:59,161 DEBUG:   b464b005-3806-465c-b331-059b4722074f.Output.sqlite
+2025-07-11 12:31:59,161 DEBUG:   CZ15. PALM-SPRINGS-INTL_722868_CZ2010.epw
+2025-07-11 12:31:59,172 DEBUG:   337159a8-7d4e-4d61-a2cc-a202d6061600.json
+2025-07-11 12:31:59,173 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,201 DEBUG:   ddcacd0d-57f8-46a8-ba19-5193cc1cb5bb.Project.sqlite
+2025-07-11 12:31:59,218 DEBUG:   b464b005-3806-465c-b331-059b4722074f.Project.sqlite
+2025-07-11 12:31:59,257 DEBUG:   CZ5. SANTA-MARIA_723940_CZ2010.epw
+2025-07-11 12:31:59,266 DEBUG:   LONG-BEACH_722970_CZ2010.epw
+2025-07-11 12:31:59,283 DEBUG:   LOS-ANGELES-INTL_722950_CZ2010.epw
+2025-07-11 12:31:59,573 DEBUG: Total extracted files: 4
+2025-07-11 12:31:59,575 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,582 DEBUG:   extracted: b56acba0-b328-4109-becb-1389a1c85dfb.Output.sqlite
+2025-07-11 12:31:59,588 DEBUG:   extracted: b56acba0-b328-4109-becb-1389a1c85dfb.Project.sqlite
+2025-07-11 12:31:59,596 DEBUG:   extracted: CZ10. RIVERSIDE_722869_CZ2010.epw
+2025-07-11 12:31:59,630 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_3iq80n07\b56acba0-b328-4109-becb-1389a1c85dfb.Project.sqlite
+2025-07-11 12:31:59,632 DEBUG: Total extracted files: 4
+2025-07-11 12:31:59,634 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,634 DEBUG:   extracted: BURBANK-GLENDALE_722880_CZ2010.epw
+2025-07-11 12:31:59,635 DEBUG:   extracted: cf9bed89-a33b-47ff-9d7e-1b8c3c1b5f0c.Output.sqlite
+2025-07-11 12:31:59,637 DEBUG:   extracted: cf9bed89-a33b-47ff-9d7e-1b8c3c1b5f0c.Project.sqlite
+2025-07-11 12:31:59,643 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_cngmfxf1\cf9bed89-a33b-47ff-9d7e-1b8c3c1b5f0c.Project.sqlite
+2025-07-11 12:31:59,644 DEBUG: Number of rows in BEoptCase before update: 8
+2025-07-11 12:31:59,654 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic)', '3000 - 3999 SQFT (Basic) (Basic)']
+2025-07-11 12:31:59,655 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 12:31:59,663 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic)', '3000 - 3999 SQFT (Basic) (Basic)']
+2025-07-11 12:31:59,672 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic) (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic) (Basic)', '3000 - 3999 SQFT (Basic) (Basic) (Basic)']
+2025-07-11 12:31:59,676 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test2\MF_99-00_CZ10_JC_071522.BEopt.tmp
+2025-07-11 12:31:59,681 DEBUG: Total extracted files: 4
+2025-07-11 12:31:59,684 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic) (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic) (Basic)', '3000 - 3999 SQFT (Basic) (Basic) (Basic)']
+2025-07-11 12:31:59,684 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,688 DEBUG:   extracted: 5d859292-a714-4b89-a692-640c76acf860.Output.sqlite
+2025-07-11 12:31:59,688 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test10\MF_99-00_CZ9_JC_0801222.BEopt.tmp
+2025-07-11 12:31:59,689 DEBUG:   extracted: 5d859292-a714-4b89-a692-640c76acf860.Project.sqlite
+2025-07-11 12:31:59,689 DEBUG: Total files to repack: 4
+2025-07-11 12:31:59,692 DEBUG:   extracted: CZ13. FRESNO_723890_CZ2010.epw
+2025-07-11 12:31:59,707 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,709 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_ipvli0gh\5d859292-a714-4b89-a692-640c76acf860.Project.sqlite
+2025-07-11 12:31:59,711 DEBUG: Total extracted files: 4
+2025-07-11 12:31:59,718 DEBUG: Total files to repack: 4
+2025-07-11 12:31:59,719 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,719 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,720 DEBUG:   extracted: 9efaab0e-d2a3-45e6-ac24-eabd7151e757.Output.sqlite
+2025-07-11 12:31:59,722 DEBUG:   adding: b56acba0-b328-4109-becb-1389a1c85dfb.Output.sqlite
+2025-07-11 12:31:59,727 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 12:31:59,728 DEBUG:   extracted: 9efaab0e-d2a3-45e6-ac24-eabd7151e757.Project.sqlite
+2025-07-11 12:31:59,731 DEBUG:   extracted: CZ14. PALMDALE_723820_CZ2010.epw
+2025-07-11 12:31:59,731 DEBUG:   adding: BURBANK-GLENDALE_722880_CZ2010.epw
+2025-07-11 12:31:59,732 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic)', '3000 - 3999 SQFT (Basic) (Basic)']
+2025-07-11 12:31:59,735 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_er_ed7e_\9efaab0e-d2a3-45e6-ac24-eabd7151e757.Project.sqlite
+2025-07-11 12:31:59,737 DEBUG: Total extracted files: 4
+2025-07-11 12:31:59,738 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,739 DEBUG:   extracted: b71e1379-0206-41fc-8357-ebeec0d7109a.Output.sqlite
+2025-07-11 12:31:59,740 DEBUG:   extracted: b71e1379-0206-41fc-8357-ebeec0d7109a.Project.sqlite
+2025-07-11 12:31:59,741 DEBUG:   extracted: CZ15. PALM-SPRINGS-INTL_722868_CZ2010.epw
+2025-07-11 12:31:59,743 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 12:31:59,744 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_qgiqfjhe\b71e1379-0206-41fc-8357-ebeec0d7109a.Project.sqlite
+2025-07-11 12:31:59,744 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic)', '3000 - 3999 SQFT (Basic) (Basic)']
+2025-07-11 12:31:59,747 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 12:31:59,748 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic)', '3000 - 3999 SQFT (Basic) (Basic)']
+2025-07-11 12:31:59,750 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic) (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic) (Basic)', '3000 - 3999 SQFT (Basic) (Basic) (Basic)']
+2025-07-11 12:31:59,751 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test3\MF_99-00_CZ13_AP_071222.BEopt.tmp
+2025-07-11 12:31:59,760 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic) (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic) (Basic)', '3000 - 3999 SQFT (Basic) (Basic) (Basic)']
+2025-07-11 12:31:59,762 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic) (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic) (Basic)', '3000 - 3999 SQFT (Basic) (Basic) (Basic)']
+2025-07-11 12:31:59,771 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test4\MF_99-00_CZ14_AP_071222.BEopt.tmp
+2025-07-11 12:31:59,772 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test5\MF_99-00_CZ15_AP_071222.BEopt.tmp
+2025-07-11 12:31:59,773 DEBUG: Total files to repack: 4
+2025-07-11 12:31:59,773 DEBUG: Total extracted files: 4
+2025-07-11 12:31:59,774 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,775 DEBUG: Total extracted files: 4
+2025-07-11 12:31:59,780 DEBUG:   extracted: 19188d0a-7bbc-4996-838f-3c0c3977c2d3.Output.sqlite
+2025-07-11 12:31:59,784 DEBUG:   extracted: 01617c64-0dc2-4252-a1fa-56aa4d102714.Output.sqlite
+2025-07-11 12:31:59,785 DEBUG:   extracted: 19188d0a-7bbc-4996-838f-3c0c3977c2d3.Project.sqlite
+2025-07-11 12:31:59,785 DEBUG:   extracted: 01617c64-0dc2-4252-a1fa-56aa4d102714.Project.sqlite
+2025-07-11 12:31:59,785 DEBUG: Total files to repack: 4
+2025-07-11 12:31:59,785 DEBUG: Total files to repack: 4
+2025-07-11 12:31:59,786 DEBUG:   extracted: 337159a8-7d4e-4d61-a2cc-a202d6061600.json
+2025-07-11 12:31:59,787 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,787 DEBUG:   adding: 5d859292-a714-4b89-a692-640c76acf860.Output.sqlite
+2025-07-11 12:31:59,787 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,788 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,789 DEBUG:   extracted: CZ5. SANTA-MARIA_723940_CZ2010.epw
+2025-07-11 12:31:59,789 DEBUG:   extracted: LONG-BEACH_722970_CZ2010.epw
+2025-07-11 12:31:59,797 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_k16vkxkh\19188d0a-7bbc-4996-838f-3c0c3977c2d3.Project.sqlite
+2025-07-11 12:31:59,799 DEBUG:   adding: 9efaab0e-d2a3-45e6-ac24-eabd7151e757.Output.sqlite
+2025-07-11 12:31:59,800 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_4k6ym4_h\01617c64-0dc2-4252-a1fa-56aa4d102714.Project.sqlite
+2025-07-11 12:31:59,800 DEBUG:   adding: b71e1379-0206-41fc-8357-ebeec0d7109a.Output.sqlite
+2025-07-11 12:31:59,802 DEBUG: Total extracted files: 4
+2025-07-11 12:31:59,802 DEBUG: Number of rows in BEoptCase before update: 10
+2025-07-11 12:31:59,802 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,803 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic)', '2000 - 2499 SQFT (2) (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic)']
+2025-07-11 12:31:59,803 DEBUG:   extracted: CZ16. BLUE-CANYON_725845_CZ2010.epw
+2025-07-11 12:31:59,803 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 12:31:59,804 DEBUG:   extracted: ddcacd0d-57f8-46a8-ba19-5193cc1cb5bb.Output.sqlite
+2025-07-11 12:31:59,804 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic)', '3000 - 3999 SQFT (Basic) (Basic)']
+2025-07-11 12:31:59,805 DEBUG:   extracted: ddcacd0d-57f8-46a8-ba19-5193cc1cb5bb.Project.sqlite
+2025-07-11 12:31:59,806 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_rbn1ep9v\ddcacd0d-57f8-46a8-ba19-5193cc1cb5bb.Project.sqlite
+2025-07-11 12:31:59,808 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 12:31:59,808 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic)', '3000 - 3999 SQFT (Basic) (Basic)']
+2025-07-11 12:31:59,814 DEBUG: Total extracted files: 4
+2025-07-11 12:31:59,814 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,814 DEBUG:   extracted: b464b005-3806-465c-b331-059b4722074f.Output.sqlite
+2025-07-11 12:31:59,815 DEBUG:   extracted: b464b005-3806-465c-b331-059b4722074f.Project.sqlite
+2025-07-11 12:31:59,815 DEBUG:   extracted: LOS-ANGELES-INTL_722950_CZ2010.epw
+2025-07-11 12:31:59,816 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_zacqlz_q\b464b005-3806-465c-b331-059b4722074f.Project.sqlite
+2025-07-11 12:31:59,818 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 12:31:59,818 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic)', '3000 - 3999 SQFT (Basic) (Basic)']
+2025-07-11 12:31:59,825 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic) (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic) (Basic)', '2000 - 2499 SQFT (2) (Basic) (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic) (Basic)']
+2025-07-11 12:31:59,826 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test7\MF_99-00_CZ5_JC_080122.BEopt.tmp
+2025-07-11 12:31:59,829 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic) (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic) (Basic)', '3000 - 3999 SQFT (Basic) (Basic) (Basic)']
+2025-07-11 12:31:59,829 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic) (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic) (Basic)', '3000 - 3999 SQFT (Basic) (Basic) (Basic)']
+2025-07-11 12:31:59,830 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test9\MF_99-00-CZ8_JC_080322.BEopt.tmp
+2025-07-11 12:31:59,831 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test6\MF_99-00_CZ16_AP_060122.BEopt.tmp
+2025-07-11 12:31:59,831 DEBUG: Total files to repack: 4
+2025-07-11 12:31:59,832 DEBUG:   adding: 19188d0a-7bbc-4996-838f-3c0c3977c2d3.Output.sqlite
+2025-07-11 12:31:59,836 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic) (Basic) (Basic)', '1500 - 1999 SQFT (Basic) (Basic) (Basic)', '2000 - 2499 SQFT (Basic) (Basic) (Basic)', '2500 - 2999 SQFT (Basic) (Basic) (Basic)', '3000 - 3999 SQFT (Basic) (Basic) (Basic)']
+2025-07-11 12:31:59,851 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test8\MF_99-00_CZ6_AP_060122.BEopt.tmp
+2025-07-11 12:31:59,853 DEBUG: Total files to repack: 4
+2025-07-11 12:31:59,853 DEBUG:   adding: 01617c64-0dc2-4252-a1fa-56aa4d102714.Output.sqlite
+2025-07-11 12:31:59,854 DEBUG: Total files to repack: 4
+2025-07-11 12:31:59,857 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,860 DEBUG: Total files to repack: 4
+2025-07-11 12:31:59,861 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:31:59,864 DEBUG:   adding: CZ16. BLUE-CANYON_725845_CZ2010.epw
+2025-07-11 12:31:59,865 DEBUG:   adding: b464b005-3806-465c-b331-059b4722074f.Output.sqlite
+2025-07-11 12:31:59,916 DEBUG:   adding: b56acba0-b328-4109-becb-1389a1c85dfb.Project.sqlite
+2025-07-11 12:31:59,943 DEBUG:   adding: cf9bed89-a33b-47ff-9d7e-1b8c3c1b5f0c.Output.sqlite
+2025-07-11 12:31:59,975 DEBUG:   adding: 9efaab0e-d2a3-45e6-ac24-eabd7151e757.Project.sqlite
+2025-07-11 12:31:59,979 DEBUG:   adding: b71e1379-0206-41fc-8357-ebeec0d7109a.Project.sqlite
+2025-07-11 12:31:59,984 DEBUG:   adding: 5d859292-a714-4b89-a692-640c76acf860.Project.sqlite
+2025-07-11 12:32:00,010 DEBUG:   adding: 19188d0a-7bbc-4996-838f-3c0c3977c2d3.Project.sqlite
+2025-07-11 12:32:00,033 DEBUG:   adding: 01617c64-0dc2-4252-a1fa-56aa4d102714.Project.sqlite
+2025-07-11 12:32:00,050 DEBUG:   adding: b464b005-3806-465c-b331-059b4722074f.Project.sqlite
+2025-07-11 12:32:00,077 DEBUG:   adding: ddcacd0d-57f8-46a8-ba19-5193cc1cb5bb.Output.sqlite
+2025-07-11 12:32:00,363 DEBUG:   adding: cf9bed89-a33b-47ff-9d7e-1b8c3c1b5f0c.Project.sqlite
+2025-07-11 12:32:00,485 DEBUG:   adding: ddcacd0d-57f8-46a8-ba19-5193cc1cb5bb.Project.sqlite
+2025-07-11 12:32:06,609 DEBUG:   adding: CZ10. RIVERSIDE_722869_CZ2010.epw
+2025-07-11 12:32:07,410 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test2\MF_99-00_CZ10_JC_071522.BEopt
+2025-07-11 12:32:07,415 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_3iq80n07
+2025-07-11 12:32:08,489 DEBUG:   adding: CZ13. FRESNO_723890_CZ2010.epw
+2025-07-11 12:32:08,554 DEBUG:   adding: CZ14. PALMDALE_723820_CZ2010.epw
+2025-07-11 12:32:08,563 DEBUG:   adding: LOS-ANGELES-INTL_722950_CZ2010.epw
+2025-07-11 12:32:08,594 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 12:32:08,597 DEBUG:   adding: LONG-BEACH_722970_CZ2010.epw
+2025-07-11 12:32:08,737 DEBUG:   adding: CZ15. PALM-SPRINGS-INTL_722868_CZ2010.epw
+2025-07-11 12:32:08,784 DEBUG:   adding: 337159a8-7d4e-4d61-a2cc-a202d6061600.json
+2025-07-11 12:32:08,821 DEBUG:   adding: CZ5. SANTA-MARIA_723940_CZ2010.epw
+2025-07-11 12:32:08,853 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test10\MF_99-00_CZ9_JC_0801222.BEopt
+2025-07-11 12:32:08,865 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_cngmfxf1
+2025-07-11 12:32:08,939 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test3\MF_99-00_CZ13_AP_071222.BEopt
+2025-07-11 12:32:08,946 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_ipvli0gh
+2025-07-11 12:32:08,952 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test6\MF_99-00_CZ16_AP_060122.BEopt
+2025-07-11 12:32:08,963 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_rbn1ep9v
+2025-07-11 12:32:08,973 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test4\MF_99-00_CZ14_AP_071222.BEopt
+2025-07-11 12:32:08,985 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_er_ed7e_
+2025-07-11 12:32:09,026 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test9\MF_99-00-CZ8_JC_080322.BEopt
+2025-07-11 12:32:09,032 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_4k6ym4_h
+2025-07-11 12:32:09,035 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test8\MF_99-00_CZ6_AP_060122.BEopt
+2025-07-11 12:32:09,043 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_zacqlz_q
+2025-07-11 12:32:09,571 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test7\MF_99-00_CZ5_JC_080122.BEopt
+2025-07-11 12:32:09,577 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_k16vkxkh
+2025-07-11 12:32:09,577 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test5\MF_99-00_CZ15_AP_071222.BEopt
+2025-07-11 12:32:09,586 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_qgiqfjhe
+2025-07-11 12:32:09,587 INFO: Batch complete: 9 succeeded, 0 failed
+2025-07-11 19:46:42,132 ERROR: Instances directory not found: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Final Build\Instances
+2025-07-11 19:47:49,987 INFO: Found 9 .beopt file(s) to process under O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances
+2025-07-11 19:47:49,989 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test10\MF_99-00_CZ9_JC_0801222.BEopt ===
+2025-07-11 19:47:49,989 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test2\MF_99-00_CZ10_JC_071522.BEopt ===
+2025-07-11 19:47:49,989 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test3\MF_99-00_CZ13_AP_071222.BEopt ===
+2025-07-11 19:47:49,990 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test4\MF_99-00_CZ14_AP_071222.BEopt ===
+2025-07-11 19:47:49,990 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test5\MF_99-00_CZ15_AP_071222.BEopt ===
+2025-07-11 19:47:49,990 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test6\MF_99-00_CZ16_AP_060122.BEopt ===
+2025-07-11 19:47:49,990 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test7\MF_99-00_CZ5_JC_080122.BEopt ===
+2025-07-11 19:47:49,990 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test8\MF_99-00_CZ6_AP_060122.BEopt ===
+2025-07-11 19:47:49,991 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test9\MF_99-00-CZ8_JC_080322.BEopt ===
+2025-07-11 19:47:49,991 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_n0lb_b6n
+2025-07-11 19:47:49,991 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_zi27kvbz
+2025-07-11 19:47:49,991 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_gl41xk77
+2025-07-11 19:47:49,991 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_qju8p68h
+2025-07-11 19:47:49,991 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_qdwa1ft_
+2025-07-11 19:47:49,992 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_fuomn4or
+2025-07-11 19:47:49,992 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_k0mmsp6o
+2025-07-11 19:47:49,993 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_ldh4hu4f
+2025-07-11 19:47:49,993 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_9ebp8065
+2025-07-11 19:47:50,021 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 19:47:50,022 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 19:47:50,022 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 19:47:50,022 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 19:47:50,022 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 19:47:50,022 DEBUG:   CZ13. FRESNO_723890_CZ2010.epw
+2025-07-11 19:47:50,022 DEBUG:   BURBANK-GLENDALE_722880_CZ2010.epw
+2025-07-11 19:47:50,023 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 19:47:50,023 DEBUG:   CZ10. RIVERSIDE_722869_CZ2010.epw
+2025-07-11 19:47:50,023 DEBUG:   CZ14. PALMDALE_723820_CZ2010.epw
+2025-07-11 19:47:50,023 DEBUG:   CZ15. PALM-SPRINGS-INTL_722868_CZ2010.epw
+2025-07-11 19:47:50,024 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 19:47:50,024 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 19:47:50,024 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:50,024 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:50,025 DEBUG:   CZ16. BLUE-CANYON_725845_CZ2010.epw
+2025-07-11 19:47:50,025 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 19:47:50,025 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:50,025 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:50,026 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:50,026 DEBUG:   CZ5. SANTA-MARIA_723940_CZ2010.epw
+2025-07-11 19:47:50,026 DEBUG:   LOS-ANGELES-INTL_722950_CZ2010.epw
+2025-07-11 19:47:50,027 DEBUG:   650ba5e9-76b9-41b7-9306-262f826ada1b.Output.sqlite
+2025-07-11 19:47:50,027 DEBUG:   cb5ffc7d-79a3-4fea-bdef-5b3580783a0e.Output.sqlite
+2025-07-11 19:47:50,028 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:50,028 DEBUG:   LONG-BEACH_722970_CZ2010.epw
+2025-07-11 19:47:50,028 DEBUG:   fd80d9d0-3cdd-4e9e-88c7-6acc24e2b472.Output.sqlite
+2025-07-11 19:47:50,029 DEBUG:   ed048bd3-3df0-46fe-9e68-158f3815353c.Output.sqlite
+2025-07-11 19:47:50,029 DEBUG:   4979102a-cc21-4258-b301-3fed6d104e55.Output.sqlite
+2025-07-11 19:47:50,029 DEBUG:   337159a8-7d4e-4d61-a2cc-a202d6061600.json
+2025-07-11 19:47:50,030 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:50,030 DEBUG:   650ba5e9-76b9-41b7-9306-262f826ada1b.Project.sqlite
+2025-07-11 19:47:50,030 DEBUG:   cb5ffc7d-79a3-4fea-bdef-5b3580783a0e.Project.sqlite
+2025-07-11 19:47:50,031 DEBUG:   d8b5ac38-b492-4ce9-a9c0-30ade29d11a9.Output.sqlite
+2025-07-11 19:47:50,031 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:50,031 DEBUG:   fd80d9d0-3cdd-4e9e-88c7-6acc24e2b472.Project.sqlite
+2025-07-11 19:47:50,032 DEBUG:   ed048bd3-3df0-46fe-9e68-158f3815353c.Project.sqlite
+2025-07-11 19:47:50,032 DEBUG:   4979102a-cc21-4258-b301-3fed6d104e55.Project.sqlite
+2025-07-11 19:47:50,032 DEBUG:   50885a8b-b5c1-48f8-898b-91adc1405f99.Output.sqlite
+2025-07-11 19:47:50,033 DEBUG:   06c5a09e-78c6-493e-af72-aeff99619d8c.Output.sqlite
+2025-07-11 19:47:50,034 DEBUG:   d8b5ac38-b492-4ce9-a9c0-30ade29d11a9.Project.sqlite
+2025-07-11 19:47:50,034 DEBUG:   f9cc8223-aeac-4da0-b7fc-53c95960dfd8.Output.sqlite
+2025-07-11 19:47:50,078 DEBUG:   50885a8b-b5c1-48f8-898b-91adc1405f99.Project.sqlite
+2025-07-11 19:47:50,118 DEBUG:   06c5a09e-78c6-493e-af72-aeff99619d8c.Project.sqlite
+2025-07-11 19:47:50,546 DEBUG: Total extracted files: 4
+2025-07-11 19:47:50,561 DEBUG: Total extracted files: 4
+2025-07-11 19:47:50,823 DEBUG:   f9cc8223-aeac-4da0-b7fc-53c95960dfd8.Project.sqlite
+2025-07-11 19:47:50,874 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:50,882 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:50,886 DEBUG:   extracted: 650ba5e9-76b9-41b7-9306-262f826ada1b.Output.sqlite
+2025-07-11 19:47:50,887 DEBUG:   extracted: BURBANK-GLENDALE_722880_CZ2010.epw
+2025-07-11 19:47:50,887 DEBUG:   extracted: 650ba5e9-76b9-41b7-9306-262f826ada1b.Project.sqlite
+2025-07-11 19:47:50,888 DEBUG:   extracted: cb5ffc7d-79a3-4fea-bdef-5b3580783a0e.Output.sqlite
+2025-07-11 19:47:50,888 DEBUG:   extracted: CZ13. FRESNO_723890_CZ2010.epw
+2025-07-11 19:47:50,889 DEBUG:   extracted: cb5ffc7d-79a3-4fea-bdef-5b3580783a0e.Project.sqlite
+2025-07-11 19:47:50,890 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_gl41xk77\650ba5e9-76b9-41b7-9306-262f826ada1b.Project.sqlite
+2025-07-11 19:47:50,907 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_n0lb_b6n\cb5ffc7d-79a3-4fea-bdef-5b3580783a0e.Project.sqlite
+2025-07-11 19:47:50,940 DEBUG: Total extracted files: 4
+2025-07-11 19:47:50,970 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 19:47:50,999 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 19:47:51,019 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:51,053 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2500 - 2999 SQFT', '3000 - 3999 SQFT']
+2025-07-11 19:47:51,053 DEBUG:   extracted: CZ10. RIVERSIDE_722869_CZ2010.epw
+2025-07-11 19:47:51,053 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2500 - 2999 SQFT', '3000 - 3999 SQFT']
+2025-07-11 19:47:51,055 DEBUG:   extracted: fd80d9d0-3cdd-4e9e-88c7-6acc24e2b472.Output.sqlite
+2025-07-11 19:47:51,056 DEBUG:   extracted: fd80d9d0-3cdd-4e9e-88c7-6acc24e2b472.Project.sqlite
+2025-07-11 19:47:51,057 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_qju8p68h\fd80d9d0-3cdd-4e9e-88c7-6acc24e2b472.Project.sqlite
+2025-07-11 19:47:51,061 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 19:47:51,062 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2500 - 2999 SQFT', '3000 - 3999 SQFT']
+2025-07-11 19:47:51,078 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)', '3000 - 3999 SQFT (Basic)']
+2025-07-11 19:47:51,079 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)', '3000 - 3999 SQFT (Basic)']
+2025-07-11 19:47:51,079 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test3\MF_99-00_CZ13_AP_071222.BEopt.tmp
+2025-07-11 19:47:51,081 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test10\MF_99-00_CZ9_JC_0801222.BEopt.tmp
+2025-07-11 19:47:51,088 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)', '3000 - 3999 SQFT (Basic)']
+2025-07-11 19:47:51,108 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test2\MF_99-00_CZ10_JC_071522.BEopt.tmp
+2025-07-11 19:47:51,110 DEBUG: Total files to repack: 4
+2025-07-11 19:47:51,110 DEBUG: Total files to repack: 4
+2025-07-11 19:47:51,111 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:51,112 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:51,129 DEBUG: Total files to repack: 4
+2025-07-11 19:47:51,130 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:51,144 DEBUG:   adding: 650ba5e9-76b9-41b7-9306-262f826ada1b.Output.sqlite
+2025-07-11 19:47:51,144 DEBUG:   adding: BURBANK-GLENDALE_722880_CZ2010.epw
+2025-07-11 19:47:51,145 DEBUG: Total extracted files: 4
+2025-07-11 19:47:51,148 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:51,149 DEBUG:   extracted: CZ14. PALMDALE_723820_CZ2010.epw
+2025-07-11 19:47:51,149 DEBUG:   adding: CZ10. RIVERSIDE_722869_CZ2010.epw
+2025-07-11 19:47:51,150 DEBUG:   extracted: ed048bd3-3df0-46fe-9e68-158f3815353c.Output.sqlite
+2025-07-11 19:47:51,150 DEBUG: Total extracted files: 4
+2025-07-11 19:47:51,152 DEBUG:   extracted: ed048bd3-3df0-46fe-9e68-158f3815353c.Project.sqlite
+2025-07-11 19:47:51,153 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:51,154 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_zi27kvbz\ed048bd3-3df0-46fe-9e68-158f3815353c.Project.sqlite
+2025-07-11 19:47:51,154 DEBUG:   extracted: 4979102a-cc21-4258-b301-3fed6d104e55.Output.sqlite
+2025-07-11 19:47:51,155 DEBUG:   extracted: 4979102a-cc21-4258-b301-3fed6d104e55.Project.sqlite
+2025-07-11 19:47:51,156 DEBUG:   extracted: CZ15. PALM-SPRINGS-INTL_722868_CZ2010.epw
+2025-07-11 19:47:51,157 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_qdwa1ft_\4979102a-cc21-4258-b301-3fed6d104e55.Project.sqlite
+2025-07-11 19:47:51,158 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 19:47:51,159 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2500 - 2999 SQFT', '3000 - 3999 SQFT']
+2025-07-11 19:47:51,160 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 19:47:51,161 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2500 - 2999 SQFT', '3000 - 3999 SQFT']
+2025-07-11 19:47:51,177 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)', '3000 - 3999 SQFT (Basic)']
+2025-07-11 19:47:51,177 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test4\MF_99-00_CZ14_AP_071222.BEopt.tmp
+2025-07-11 19:47:51,190 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)', '3000 - 3999 SQFT (Basic)']
+2025-07-11 19:47:51,201 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test5\MF_99-00_CZ15_AP_071222.BEopt.tmp
+2025-07-11 19:47:51,204 DEBUG: Total files to repack: 4
+2025-07-11 19:47:51,206 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:51,224 DEBUG: Total files to repack: 4
+2025-07-11 19:47:51,225 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:51,229 DEBUG:   adding: CZ14. PALMDALE_723820_CZ2010.epw
+2025-07-11 19:47:51,233 DEBUG:   adding: 4979102a-cc21-4258-b301-3fed6d104e55.Output.sqlite
+2025-07-11 19:47:51,239 DEBUG: Total extracted files: 4
+2025-07-11 19:47:51,240 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:51,240 DEBUG:   extracted: CZ16. BLUE-CANYON_725845_CZ2010.epw
+2025-07-11 19:47:51,241 DEBUG:   extracted: d8b5ac38-b492-4ce9-a9c0-30ade29d11a9.Output.sqlite
+2025-07-11 19:47:51,241 DEBUG:   extracted: d8b5ac38-b492-4ce9-a9c0-30ade29d11a9.Project.sqlite
+2025-07-11 19:47:51,242 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_fuomn4or\d8b5ac38-b492-4ce9-a9c0-30ade29d11a9.Project.sqlite
+2025-07-11 19:47:51,244 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 19:47:51,245 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2500 - 2999 SQFT', '3000 - 3999 SQFT']
+2025-07-11 19:47:51,262 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)', '3000 - 3999 SQFT (Basic)']
+2025-07-11 19:47:51,263 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test6\MF_99-00_CZ16_AP_060122.BEopt.tmp
+2025-07-11 19:47:51,289 DEBUG: Total files to repack: 4
+2025-07-11 19:47:51,290 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:51,299 DEBUG:   adding: CZ16. BLUE-CANYON_725845_CZ2010.epw
+2025-07-11 19:47:51,313 DEBUG: Total extracted files: 4
+2025-07-11 19:47:51,314 DEBUG:   extracted: 06c5a09e-78c6-493e-af72-aeff99619d8c.Output.sqlite
+2025-07-11 19:47:51,314 DEBUG:   extracted: 06c5a09e-78c6-493e-af72-aeff99619d8c.Project.sqlite
+2025-07-11 19:47:51,315 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:51,315 DEBUG:   extracted: LOS-ANGELES-INTL_722950_CZ2010.epw
+2025-07-11 19:47:51,316 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_ldh4hu4f\06c5a09e-78c6-493e-af72-aeff99619d8c.Project.sqlite
+2025-07-11 19:47:51,318 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 19:47:51,319 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2500 - 2999 SQFT', '3000 - 3999 SQFT']
+2025-07-11 19:47:51,335 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)', '3000 - 3999 SQFT (Basic)']
+2025-07-11 19:47:51,336 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test8\MF_99-00_CZ6_AP_060122.BEopt.tmp
+2025-07-11 19:47:51,340 DEBUG: Total extracted files: 4
+2025-07-11 19:47:51,357 DEBUG: Total extracted files: 4
+2025-07-11 19:47:51,360 DEBUG:   adding: cb5ffc7d-79a3-4fea-bdef-5b3580783a0e.Output.sqlite
+2025-07-11 19:47:51,369 DEBUG:   extracted: 337159a8-7d4e-4d61-a2cc-a202d6061600.json
+2025-07-11 19:47:51,369 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:51,369 DEBUG:   adding: 650ba5e9-76b9-41b7-9306-262f826ada1b.Project.sqlite
+2025-07-11 19:47:51,370 DEBUG: Total files to repack: 4
+2025-07-11 19:47:51,370 DEBUG:   extracted: 50885a8b-b5c1-48f8-898b-91adc1405f99.Output.sqlite
+2025-07-11 19:47:51,370 DEBUG:   extracted: f9cc8223-aeac-4da0-b7fc-53c95960dfd8.Output.sqlite
+2025-07-11 19:47:51,371 DEBUG:   adding: fd80d9d0-3cdd-4e9e-88c7-6acc24e2b472.Output.sqlite
+2025-07-11 19:47:51,371 DEBUG:   adding: 06c5a09e-78c6-493e-af72-aeff99619d8c.Output.sqlite
+2025-07-11 19:47:51,371 DEBUG:   extracted: 50885a8b-b5c1-48f8-898b-91adc1405f99.Project.sqlite
+2025-07-11 19:47:51,372 DEBUG:   extracted: f9cc8223-aeac-4da0-b7fc-53c95960dfd8.Project.sqlite
+2025-07-11 19:47:51,376 DEBUG:   extracted: CZ5. SANTA-MARIA_723940_CZ2010.epw
+2025-07-11 19:47:51,376 DEBUG:   extracted: LONG-BEACH_722970_CZ2010.epw
+2025-07-11 19:47:51,376 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_k0mmsp6o\50885a8b-b5c1-48f8-898b-91adc1405f99.Project.sqlite
+2025-07-11 19:47:51,377 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_9ebp8065\f9cc8223-aeac-4da0-b7fc-53c95960dfd8.Project.sqlite
+2025-07-11 19:47:51,379 DEBUG: Number of rows in BEoptCase before update: 10
+2025-07-11 19:47:51,379 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 19:47:51,379 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2000 - 2499 SQFT (2)', '2500 - 2999 SQFT']
+2025-07-11 19:47:51,380 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2500 - 2999 SQFT', '3000 - 3999 SQFT']
+2025-07-11 19:47:51,402 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)', '3000 - 3999 SQFT (Basic)']
+2025-07-11 19:47:51,402 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (2) (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)']
+2025-07-11 19:47:51,402 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test9\MF_99-00-CZ8_JC_080322.BEopt.tmp
+2025-07-11 19:47:51,403 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test7\MF_99-00_CZ5_JC_080122.BEopt.tmp
+2025-07-11 19:47:51,419 DEBUG:   adding: 4979102a-cc21-4258-b301-3fed6d104e55.Project.sqlite
+2025-07-11 19:47:51,421 DEBUG:   adding: ed048bd3-3df0-46fe-9e68-158f3815353c.Output.sqlite
+2025-07-11 19:47:51,435 DEBUG: Total files to repack: 4
+2025-07-11 19:47:51,435 DEBUG: Total files to repack: 4
+2025-07-11 19:47:51,435 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:47:51,436 DEBUG:   adding: 337159a8-7d4e-4d61-a2cc-a202d6061600.json
+2025-07-11 19:47:51,443 DEBUG:   adding: f9cc8223-aeac-4da0-b7fc-53c95960dfd8.Output.sqlite
+2025-07-11 19:47:51,450 DEBUG:   adding: 50885a8b-b5c1-48f8-898b-91adc1405f99.Output.sqlite
+2025-07-11 19:47:51,489 DEBUG:   adding: d8b5ac38-b492-4ce9-a9c0-30ade29d11a9.Output.sqlite
+2025-07-11 19:47:51,550 DEBUG:   adding: 06c5a09e-78c6-493e-af72-aeff99619d8c.Project.sqlite
+2025-07-11 19:47:51,606 DEBUG:   adding: f9cc8223-aeac-4da0-b7fc-53c95960dfd8.Project.sqlite
+2025-07-11 19:47:51,619 DEBUG:   adding: 50885a8b-b5c1-48f8-898b-91adc1405f99.Project.sqlite
+2025-07-11 19:47:51,659 DEBUG:   adding: fd80d9d0-3cdd-4e9e-88c7-6acc24e2b472.Project.sqlite
+2025-07-11 19:47:51,710 DEBUG:   adding: ed048bd3-3df0-46fe-9e68-158f3815353c.Project.sqlite
+2025-07-11 19:47:51,750 DEBUG:   adding: cb5ffc7d-79a3-4fea-bdef-5b3580783a0e.Project.sqlite
+2025-07-11 19:47:51,866 DEBUG:   adding: d8b5ac38-b492-4ce9-a9c0-30ade29d11a9.Project.sqlite
+2025-07-11 19:48:00,112 DEBUG:   adding: CZ15. PALM-SPRINGS-INTL_722868_CZ2010.epw
+2025-07-11 19:48:00,224 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 19:48:00,226 DEBUG:   adding: LOS-ANGELES-INTL_722950_CZ2010.epw
+2025-07-11 19:48:00,238 DEBUG:   adding: CZ13. FRESNO_723890_CZ2010.epw
+2025-07-11 19:48:00,439 DEBUG:   adding: CZ5. SANTA-MARIA_723940_CZ2010.epw
+2025-07-11 19:48:00,462 DEBUG:   adding: LONG-BEACH_722970_CZ2010.epw
+2025-07-11 19:48:00,728 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test10\MF_99-00_CZ9_JC_0801222.BEopt
+2025-07-11 19:48:00,737 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_n0lb_b6n
+2025-07-11 19:48:00,747 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test2\MF_99-00_CZ10_JC_071522.BEopt
+2025-07-11 19:48:00,753 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test5\MF_99-00_CZ15_AP_071222.BEopt
+2025-07-11 19:48:00,766 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_qju8p68h
+2025-07-11 19:48:00,768 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_qdwa1ft_
+2025-07-11 19:48:00,780 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test3\MF_99-00_CZ13_AP_071222.BEopt
+2025-07-11 19:48:00,796 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_gl41xk77
+2025-07-11 19:48:00,855 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test8\MF_99-00_CZ6_AP_060122.BEopt
+2025-07-11 19:48:00,865 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_ldh4hu4f
+2025-07-11 19:48:00,884 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test6\MF_99-00_CZ16_AP_060122.BEopt
+2025-07-11 19:48:00,895 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_fuomn4or
+2025-07-11 19:48:00,905 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test4\MF_99-00_CZ14_AP_071222.BEopt
+2025-07-11 19:48:00,912 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_zi27kvbz
+2025-07-11 19:48:00,915 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test7\MF_99-00_CZ5_JC_080122.BEopt
+2025-07-11 19:48:00,921 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_k0mmsp6o
+2025-07-11 19:48:00,952 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test9\MF_99-00-CZ8_JC_080322.BEopt
+2025-07-11 19:48:00,967 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_9ebp8065
+2025-07-11 19:48:00,988 INFO: Batch complete: 9 succeeded, 0 failed
+2025-07-11 21:14:21,866 INFO: Found 9 .beopt file(s) to process under O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances
+2025-07-11 21:14:21,884 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test10\MF_99-00_CZ9_JC_0801222.BEopt ===
+2025-07-11 21:14:21,884 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test2\MF_99-00_CZ10_JC_071522.BEopt ===
+2025-07-11 21:14:21,884 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test3\MF_99-00_CZ13_AP_071222.BEopt ===
+2025-07-11 21:14:21,885 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test4\MF_99-00_CZ14_AP_071222.BEopt ===
+2025-07-11 21:14:21,885 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test5\MF_99-00_CZ15_AP_071222.BEopt ===
+2025-07-11 21:14:21,885 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test6\MF_99-00_CZ16_AP_060122.BEopt ===
+2025-07-11 21:14:21,885 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test7\MF_99-00_CZ5_JC_080122.BEopt ===
+2025-07-11 21:14:21,885 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test8\MF_99-00_CZ6_AP_060122.BEopt ===
+2025-07-11 21:14:21,886 INFO: === Processing O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test9\MF_99-00-CZ8_JC_080322.BEopt ===
+2025-07-11 21:14:21,887 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_56l33sts
+2025-07-11 21:14:21,887 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_4d_0flqw
+2025-07-11 21:14:21,887 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_t__6q_hj
+2025-07-11 21:14:21,887 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_z9sx7cbp
+2025-07-11 21:14:21,887 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_4o70mfl2
+2025-07-11 21:14:21,939 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_rqbecn8r
+2025-07-11 21:14:21,940 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_5yihhthp
+2025-07-11 21:14:21,940 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_edlij3fd
+2025-07-11 21:14:21,940 DEBUG: Extracting archive to temporary directory: C:\Users\bhamm\AppData\Local\Temp\beopt_mlj92smt
+2025-07-11 21:14:21,992 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 21:14:21,992 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 21:14:21,993 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 21:14:21,993 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 21:14:21,993 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 21:14:21,993 DEBUG:   CZ10. RIVERSIDE_722869_CZ2010.epw
+2025-07-11 21:14:21,993 DEBUG:   CZ15. PALM-SPRINGS-INTL_722868_CZ2010.epw
+2025-07-11 21:14:21,994 DEBUG:   BURBANK-GLENDALE_722880_CZ2010.epw
+2025-07-11 21:14:21,994 DEBUG:   CZ13. FRESNO_723890_CZ2010.epw
+2025-07-11 21:14:21,995 DEBUG:   CZ14. PALMDALE_723820_CZ2010.epw
+2025-07-11 21:14:21,995 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:21,995 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:21,996 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:21,996 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 21:14:21,996 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:21,996 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 21:14:21,997 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 21:14:21,997 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:21,997 DEBUG:   38d113f0-125f-4b7c-b7f3-b0fce22b4df2.Output.sqlite
+2025-07-11 21:14:21,997 DEBUG:   4a9ea719-edb5-42fa-9fc1-fed50b1848be.Output.sqlite
+2025-07-11 21:14:21,998 DEBUG:   59ca0a90-586f-4c8f-b0bd-b6fba3f471d6.Output.sqlite
+2025-07-11 21:14:21,998 DEBUG: Archive contents before extraction (4 entries):
+2025-07-11 21:14:21,998 DEBUG:   LOS-ANGELES-INTL_722950_CZ2010.epw
+2025-07-11 21:14:21,998 DEBUG:   07f7ff7f-36aa-4a10-bdf7-8ea3e19c1609.Output.sqlite
+2025-07-11 21:14:21,999 DEBUG:   CZ16. BLUE-CANYON_725845_CZ2010.epw
+2025-07-11 21:14:21,999 DEBUG:   LONG-BEACH_722970_CZ2010.epw
+2025-07-11 21:14:21,999 DEBUG:   0c9cbe1d-27a6-4deb-940e-2cf6b8dfb95a.Output.sqlite
+2025-07-11 21:14:22,000 DEBUG:   38d113f0-125f-4b7c-b7f3-b0fce22b4df2.Project.sqlite
+2025-07-11 21:14:22,000 DEBUG:   4a9ea719-edb5-42fa-9fc1-fed50b1848be.Project.sqlite
+2025-07-11 21:14:22,001 DEBUG:   59ca0a90-586f-4c8f-b0bd-b6fba3f471d6.Project.sqlite
+2025-07-11 21:14:22,001 DEBUG:   CZ5. SANTA-MARIA_723940_CZ2010.epw
+2025-07-11 21:14:22,001 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:22,002 DEBUG:   07f7ff7f-36aa-4a10-bdf7-8ea3e19c1609.Project.sqlite
+2025-07-11 21:14:22,002 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:22,003 DEBUG:   1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:22,003 DEBUG:   0c9cbe1d-27a6-4deb-940e-2cf6b8dfb95a.Project.sqlite
+2025-07-11 21:14:22,004 DEBUG:   337159a8-7d4e-4d61-a2cc-a202d6061600.json
+2025-07-11 21:14:22,005 DEBUG:   4b143144-8b2f-4dee-b181-9c0e01bb139b.Output.sqlite
+2025-07-11 21:14:22,035 DEBUG:   e515e959-05a4-429e-8c25-a8ce1a765cbb.Output.sqlite
+2025-07-11 21:14:22,052 DEBUG:   33c4eb6c-01f1-4ccc-8ad2-d62a989678b6.Output.sqlite
+2025-07-11 21:14:22,366 DEBUG:   5d27595b-8f4b-43ff-affb-bf9df908eefb.Output.sqlite
+2025-07-11 21:14:22,406 DEBUG:   4b143144-8b2f-4dee-b181-9c0e01bb139b.Project.sqlite
+2025-07-11 21:14:22,439 DEBUG:   e515e959-05a4-429e-8c25-a8ce1a765cbb.Project.sqlite
+2025-07-11 21:14:22,440 DEBUG:   33c4eb6c-01f1-4ccc-8ad2-d62a989678b6.Project.sqlite
+2025-07-11 21:14:22,440 DEBUG:   5d27595b-8f4b-43ff-affb-bf9df908eefb.Project.sqlite
+2025-07-11 21:14:22,586 DEBUG: Total extracted files: 4
+2025-07-11 21:14:22,644 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:22,645 DEBUG:   extracted: 59ca0a90-586f-4c8f-b0bd-b6fba3f471d6.Output.sqlite
+2025-07-11 21:14:22,646 DEBUG:   extracted: 59ca0a90-586f-4c8f-b0bd-b6fba3f471d6.Project.sqlite
+2025-07-11 21:14:22,647 DEBUG:   extracted: BURBANK-GLENDALE_722880_CZ2010.epw
+2025-07-11 21:14:22,652 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_56l33sts\59ca0a90-586f-4c8f-b0bd-b6fba3f471d6.Project.sqlite
+2025-07-11 21:14:22,659 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 21:14:22,662 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2500 - 2999 SQFT', '3000 - 3999 SQFT']
+2025-07-11 21:14:22,685 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)', '3000 - 3999 SQFT (Basic)']
+2025-07-11 21:14:22,686 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test10\MF_99-00_CZ9_JC_0801222.BEopt.tmp
+2025-07-11 21:14:22,713 DEBUG: Total files to repack: 4
+2025-07-11 21:14:22,714 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:22,728 DEBUG:   adding: 59ca0a90-586f-4c8f-b0bd-b6fba3f471d6.Output.sqlite
+2025-07-11 21:14:22,751 DEBUG: Total extracted files: 4
+2025-07-11 21:14:22,751 DEBUG: Total extracted files: 4
+2025-07-11 21:14:22,751 DEBUG: Total extracted files: 4
+2025-07-11 21:14:22,751 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:22,756 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:22,757 DEBUG:   extracted: 07f7ff7f-36aa-4a10-bdf7-8ea3e19c1609.Output.sqlite
+2025-07-11 21:14:22,757 DEBUG:   extracted: 38d113f0-125f-4b7c-b7f3-b0fce22b4df2.Output.sqlite
+2025-07-11 21:14:22,758 DEBUG:   extracted: 4a9ea719-edb5-42fa-9fc1-fed50b1848be.Output.sqlite
+2025-07-11 21:14:22,759 DEBUG:   extracted: 07f7ff7f-36aa-4a10-bdf7-8ea3e19c1609.Project.sqlite
+2025-07-11 21:14:22,760 DEBUG:   extracted: 38d113f0-125f-4b7c-b7f3-b0fce22b4df2.Project.sqlite
+2025-07-11 21:14:22,761 DEBUG:   extracted: 4a9ea719-edb5-42fa-9fc1-fed50b1848be.Project.sqlite
+2025-07-11 21:14:22,762 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:22,762 DEBUG:   extracted: CZ10. RIVERSIDE_722869_CZ2010.epw
+2025-07-11 21:14:22,763 DEBUG:   extracted: CZ15. PALM-SPRINGS-INTL_722868_CZ2010.epw
+2025-07-11 21:14:22,764 DEBUG:   extracted: CZ13. FRESNO_723890_CZ2010.epw
+2025-07-11 21:14:22,764 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_t__6q_hj\38d113f0-125f-4b7c-b7f3-b0fce22b4df2.Project.sqlite
+2025-07-11 21:14:22,765 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_4o70mfl2\4a9ea719-edb5-42fa-9fc1-fed50b1848be.Project.sqlite
+2025-07-11 21:14:22,765 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_4d_0flqw\07f7ff7f-36aa-4a10-bdf7-8ea3e19c1609.Project.sqlite
+2025-07-11 21:14:22,773 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 21:14:22,775 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 21:14:22,776 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 21:14:22,776 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2500 - 2999 SQFT', '3000 - 3999 SQFT']
+2025-07-11 21:14:22,777 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2500 - 2999 SQFT', '3000 - 3999 SQFT']
+2025-07-11 21:14:22,778 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2500 - 2999 SQFT', '3000 - 3999 SQFT']
+2025-07-11 21:14:22,810 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)', '3000 - 3999 SQFT (Basic)']
+2025-07-11 21:14:22,812 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)', '3000 - 3999 SQFT (Basic)']
+2025-07-11 21:14:22,813 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)', '3000 - 3999 SQFT (Basic)']
+2025-07-11 21:14:22,814 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test2\MF_99-00_CZ10_JC_071522.BEopt.tmp
+2025-07-11 21:14:22,814 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test5\MF_99-00_CZ15_AP_071222.BEopt.tmp
+2025-07-11 21:14:22,816 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test3\MF_99-00_CZ13_AP_071222.BEopt.tmp
+2025-07-11 21:14:22,822 DEBUG: Total extracted files: 4
+2025-07-11 21:14:22,850 DEBUG:   extracted: 0c9cbe1d-27a6-4deb-940e-2cf6b8dfb95a.Output.sqlite
+2025-07-11 21:14:22,861 DEBUG:   extracted: 0c9cbe1d-27a6-4deb-940e-2cf6b8dfb95a.Project.sqlite
+2025-07-11 21:14:22,866 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:22,867 DEBUG:   extracted: CZ14. PALMDALE_723820_CZ2010.epw
+2025-07-11 21:14:22,869 DEBUG: Total files to repack: 4
+2025-07-11 21:14:22,870 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:22,873 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_z9sx7cbp\0c9cbe1d-27a6-4deb-940e-2cf6b8dfb95a.Project.sqlite
+2025-07-11 21:14:22,874 DEBUG: Total files to repack: 4
+2025-07-11 21:14:22,874 DEBUG: Total files to repack: 4
+2025-07-11 21:14:22,875 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:22,876 DEBUG:   adding: 07f7ff7f-36aa-4a10-bdf7-8ea3e19c1609.Output.sqlite
+2025-07-11 21:14:22,884 DEBUG:   adding: 38d113f0-125f-4b7c-b7f3-b0fce22b4df2.Output.sqlite
+2025-07-11 21:14:22,885 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 21:14:22,887 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2500 - 2999 SQFT', '3000 - 3999 SQFT']
+2025-07-11 21:14:22,896 DEBUG:   adding: 4a9ea719-edb5-42fa-9fc1-fed50b1848be.Output.sqlite
+2025-07-11 21:14:22,914 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)', '3000 - 3999 SQFT (Basic)']
+2025-07-11 21:14:22,917 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test4\MF_99-00_CZ14_AP_071222.BEopt.tmp
+2025-07-11 21:14:22,919 DEBUG: Total extracted files: 4
+2025-07-11 21:14:22,920 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:22,920 DEBUG:   extracted: 4b143144-8b2f-4dee-b181-9c0e01bb139b.Output.sqlite
+2025-07-11 21:14:22,921 DEBUG:   extracted: 4b143144-8b2f-4dee-b181-9c0e01bb139b.Project.sqlite
+2025-07-11 21:14:22,928 DEBUG: Total extracted files: 4
+2025-07-11 21:14:22,943 DEBUG:   extracted: LOS-ANGELES-INTL_722950_CZ2010.epw
+2025-07-11 21:14:22,944 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:22,946 DEBUG:   extracted: CZ16. BLUE-CANYON_725845_CZ2010.epw
+2025-07-11 21:14:22,947 DEBUG:   extracted: e515e959-05a4-429e-8c25-a8ce1a765cbb.Output.sqlite
+2025-07-11 21:14:22,947 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_5yihhthp\4b143144-8b2f-4dee-b181-9c0e01bb139b.Project.sqlite
+2025-07-11 21:14:22,948 DEBUG: Total files to repack: 4
+2025-07-11 21:14:22,948 DEBUG:   extracted: e515e959-05a4-429e-8c25-a8ce1a765cbb.Project.sqlite
+2025-07-11 21:14:22,951 DEBUG:   adding: 0c9cbe1d-27a6-4deb-940e-2cf6b8dfb95a.Output.sqlite
+2025-07-11 21:14:22,952 DEBUG:   adding: 59ca0a90-586f-4c8f-b0bd-b6fba3f471d6.Project.sqlite
+2025-07-11 21:14:22,958 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_rqbecn8r\e515e959-05a4-429e-8c25-a8ce1a765cbb.Project.sqlite
+2025-07-11 21:14:22,961 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 21:14:22,963 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2500 - 2999 SQFT', '3000 - 3999 SQFT']
+2025-07-11 21:14:22,966 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 21:14:22,967 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2500 - 2999 SQFT', '3000 - 3999 SQFT']
+2025-07-11 21:14:22,968 DEBUG: Total extracted files: 4
+2025-07-11 21:14:22,969 DEBUG:   extracted: 337159a8-7d4e-4d61-a2cc-a202d6061600.json
+2025-07-11 21:14:22,970 DEBUG:   extracted: 5d27595b-8f4b-43ff-affb-bf9df908eefb.Output.sqlite
+2025-07-11 21:14:22,970 DEBUG: Total extracted files: 4
+2025-07-11 21:14:22,971 DEBUG:   extracted: 5d27595b-8f4b-43ff-affb-bf9df908eefb.Project.sqlite
+2025-07-11 21:14:22,971 DEBUG:   extracted: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:22,971 DEBUG:   extracted: CZ5. SANTA-MARIA_723940_CZ2010.epw
+2025-07-11 21:14:22,972 DEBUG:   extracted: 33c4eb6c-01f1-4ccc-8ad2-d62a989678b6.Output.sqlite
+2025-07-11 21:14:22,972 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_mlj92smt\5d27595b-8f4b-43ff-affb-bf9df908eefb.Project.sqlite
+2025-07-11 21:14:22,973 DEBUG:   extracted: 33c4eb6c-01f1-4ccc-8ad2-d62a989678b6.Project.sqlite
+2025-07-11 21:14:22,973 DEBUG:   extracted: LONG-BEACH_722970_CZ2010.epw
+2025-07-11 21:14:22,974 DEBUG: Found SQLite database at C:\Users\bhamm\AppData\Local\Temp\beopt_edlij3fd\33c4eb6c-01f1-4ccc-8ad2-d62a989678b6.Project.sqlite
+2025-07-11 21:14:22,976 DEBUG: Number of rows in BEoptCase before update: 10
+2025-07-11 21:14:22,977 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2000 - 2499 SQFT (2)', '2500 - 2999 SQFT']
+2025-07-11 21:14:22,977 DEBUG: Number of rows in BEoptCase before update: 9
+2025-07-11 21:14:22,977 DEBUG: Sample CaseName before update: ['1000 to 1499 SQFT', '1500 - 1999 SQFT', '2000 - 2499 SQFT', '2500 - 2999 SQFT', '3000 - 3999 SQFT']
+2025-07-11 21:14:22,994 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)', '3000 - 3999 SQFT (Basic)']
+2025-07-11 21:14:22,994 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)', '3000 - 3999 SQFT (Basic)']
+2025-07-11 21:14:22,995 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test8\MF_99-00_CZ6_AP_060122.BEopt.tmp
+2025-07-11 21:14:22,996 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test6\MF_99-00_CZ16_AP_060122.BEopt.tmp
+2025-07-11 21:14:23,008 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)', '3000 - 3999 SQFT (Basic)']
+2025-07-11 21:14:23,008 DEBUG: Sample CaseName after update: ['1000 to 1499 SQFT (Basic)', '1500 - 1999 SQFT (Basic)', '2000 - 2499 SQFT (2) (Basic)', '2000 - 2499 SQFT (Basic)', '2500 - 2999 SQFT (Basic)']
+2025-07-11 21:14:23,030 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test9\MF_99-00-CZ8_JC_080322.BEopt.tmp
+2025-07-11 21:14:23,031 DEBUG: Repacking files into temporary archive O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test7\MF_99-00_CZ5_JC_080122.BEopt.tmp
+2025-07-11 21:14:23,040 DEBUG: Total files to repack: 4
+2025-07-11 21:14:23,041 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:23,045 DEBUG: Total files to repack: 4
+2025-07-11 21:14:23,046 DEBUG:   adding: 4b143144-8b2f-4dee-b181-9c0e01bb139b.Output.sqlite
+2025-07-11 21:14:23,049 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:23,053 DEBUG: Total files to repack: 4
+2025-07-11 21:14:23,053 DEBUG: Total files to repack: 4
+2025-07-11 21:14:23,053 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:23,053 DEBUG:   adding: CZ16. BLUE-CANYON_725845_CZ2010.epw
+2025-07-11 21:14:23,053 DEBUG:   adding: 337159a8-7d4e-4d61-a2cc-a202d6061600.json
+2025-07-11 21:14:23,061 DEBUG:   adding: 33c4eb6c-01f1-4ccc-8ad2-d62a989678b6.Output.sqlite
+2025-07-11 21:14:23,062 DEBUG:   adding: 5d27595b-8f4b-43ff-affb-bf9df908eefb.Output.sqlite
+2025-07-11 21:14:23,081 DEBUG:   adding: 38d113f0-125f-4b7c-b7f3-b0fce22b4df2.Project.sqlite
+2025-07-11 21:14:23,087 DEBUG:   adding: 4a9ea719-edb5-42fa-9fc1-fed50b1848be.Project.sqlite
+2025-07-11 21:14:23,091 DEBUG:   adding: 07f7ff7f-36aa-4a10-bdf7-8ea3e19c1609.Project.sqlite
+2025-07-11 21:14:23,141 DEBUG:   adding: 0c9cbe1d-27a6-4deb-940e-2cf6b8dfb95a.Project.sqlite
+2025-07-11 21:14:23,230 DEBUG:   adding: 5d27595b-8f4b-43ff-affb-bf9df908eefb.Project.sqlite
+2025-07-11 21:14:23,231 DEBUG:   adding: 4b143144-8b2f-4dee-b181-9c0e01bb139b.Project.sqlite
+2025-07-11 21:14:23,237 DEBUG:   adding: 33c4eb6c-01f1-4ccc-8ad2-d62a989678b6.Project.sqlite
+2025-07-11 21:14:23,262 DEBUG:   adding: e515e959-05a4-429e-8c25-a8ce1a765cbb.Output.sqlite
+2025-07-11 21:14:23,650 DEBUG:   adding: e515e959-05a4-429e-8c25-a8ce1a765cbb.Project.sqlite
+2025-07-11 21:14:31,521 DEBUG:   adding: BURBANK-GLENDALE_722880_CZ2010.epw
+2025-07-11 21:14:31,715 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:31,717 DEBUG:   adding: CZ13. FRESNO_723890_CZ2010.epw
+2025-07-11 21:14:31,740 DEBUG:   adding: CZ10. RIVERSIDE_722869_CZ2010.epw
+2025-07-11 21:14:31,757 DEBUG:   adding: 1441c872-cb9b-4641-89c1-7d8782f441df.json
+2025-07-11 21:14:31,760 DEBUG:   adding: CZ14. PALMDALE_723820_CZ2010.epw
+2025-07-11 21:14:31,832 DEBUG:   adding: LOS-ANGELES-INTL_722950_CZ2010.epw
+2025-07-11 21:14:31,913 DEBUG:   adding: CZ15. PALM-SPRINGS-INTL_722868_CZ2010.epw
+2025-07-11 21:14:31,958 DEBUG:   adding: LONG-BEACH_722970_CZ2010.epw
+2025-07-11 21:14:32,041 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test10\MF_99-00_CZ9_JC_0801222.BEopt
+2025-07-11 21:14:32,047 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_56l33sts
+2025-07-11 21:14:32,101 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test3\MF_99-00_CZ13_AP_071222.BEopt
+2025-07-11 21:14:32,115 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_4d_0flqw
+2025-07-11 21:14:32,150 DEBUG:   adding: CZ5. SANTA-MARIA_723940_CZ2010.epw
+2025-07-11 21:14:32,321 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test2\MF_99-00_CZ10_JC_071522.BEopt
+2025-07-11 21:14:32,331 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_t__6q_hj
+2025-07-11 21:14:32,340 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test4\MF_99-00_CZ14_AP_071222.BEopt
+2025-07-11 21:14:32,346 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_z9sx7cbp
+2025-07-11 21:14:32,399 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test8\MF_99-00_CZ6_AP_060122.BEopt
+2025-07-11 21:14:32,406 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_5yihhthp
+2025-07-11 21:14:32,474 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test5\MF_99-00_CZ15_AP_071222.BEopt
+2025-07-11 21:14:32,479 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test9\MF_99-00-CZ8_JC_080322.BEopt
+2025-07-11 21:14:32,485 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test6\MF_99-00_CZ16_AP_060122.BEopt
+2025-07-11 21:14:32,498 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_rqbecn8r
+2025-07-11 21:14:32,498 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_edlij3fd
+2025-07-11 21:14:32,498 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_4o70mfl2
+2025-07-11 21:14:32,547 INFO: Repacked and replaced original archive: O:\Functional Areas\0 - Projects\2 - Bira Energy\0 - SQL\MF Automation\V3\Working  - 1\Instances\test7\MF_99-00_CZ5_JC_080122.BEopt
+2025-07-11 21:14:32,554 DEBUG: Cleaned up temporary directory C:\Users\bhamm\AppData\Local\Temp\beopt_mlj92smt
+2025-07-11 21:14:32,555 INFO: Batch complete: 9 succeeded, 0 failed
